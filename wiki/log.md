@@ -25,6 +25,29 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 
 ---
 
+## [2026-06-05] ingest | FVTT Statblock Importer — dh-statblock-importer (brunocalado)
+- Source: `.raw/DaggerHeart/FVTT-statblock-importer-instructions.json`
+- Summary: [[daggerheart-fvtt-statblock-importer]]
+- Pages created: [[daggerheart-fvtt-statblock-importer]]
+- Pages updated: [[domains/daggerheart/_index]], [[index]], [[log]], [[hot]]
+- Key insight: El módulo FVTT importa statblocks de texto plano con detección automática de acciones (mark stress, spend fear, tiradas de reacción, daño). Incluye prompt de IA para limpiar texto crudo — Claude puede usarlo directamente al crear adversarios/equipo para Foundry.
+
+## [2026-06-04] create | Set de Morva — Diosa de la Sangre, el Dolor y los Huesos (T3–T4 homebrew)
+- Created: [[daggerheart-set-morva]]
+- 6 piezas: Ossuary de Morva, Fémur Roto, Agujas de Vértebra, Cetro de Médula, Corona de Hueso Trenzado, Cáliz Carmesí
+- 2 consumibles: Ungüento de Tuétano, Vial de Sangre Coagulada
+- Set bonuses: Bendición de Morva (×2 piezas), Frenesí de la Diosa (×4 piezas)
+- Updated: [[domains/daggerheart/_index]], [[index]], [[hot]]
+
+## [2026-06-04] ingest | DaggerHeart — Carpeta completa (21 archivos)
+- Source: `.raw/DaggerHeart/` (21 archivos en 5 subcarpetas)
+- Summary: [[daggerheart-adversarios-oficiales]], [[daggerheart-adversarios-inventados]], [[daggerheart-campañas]], [[daggerheart-equipamiento]], [[daggerheart-encuentros]], [[daggerheart-mecanicas-nuevas]]
+- Pages created: [[domains/daggerheart/_index]], [[Daggerheart]], [[Sistema de Puntos de Batalla]], [[Tipos de Adversarios Daggerheart]], [[Dominios Daggerheart]], 6 páginas de fuente
+- Pages updated: [[index]], [[log]], [[hot]], [[sources/_index]]
+- Key insight: Vault Daggerheart cubre bestiario completo T1–T4, 3 campañas (incluyendo El Fin de Branneth grimdark y Riftmas), tablas de equipamiento T1–T4, ambientes oficiales y homebrew, y 3 mecánicas caseras (sueños, descanso malo, duelo/daño localizado).
+
+---
+
 ## [2026-04-24] save | v1.6.0 public release notes (Teams, Karpathy-style)
 - Type: release doc + visual assets
 - Locations (new): `docs/releases/v1.6.0.md` (346 lines, 6 sections, Karpathy-style prose), `wiki/meta/dragonscale-mechanism-overview.svg` (4-mechanism diagram with shared .vault-meta/ gate), `wiki/meta/dragonscale-6-test-flow.svg` (validation timeline), `wiki/meta/dragonscale-frontier-graph.svg` (M4 candidate + 3 filed pages)

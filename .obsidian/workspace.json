@@ -11,10 +11,14 @@
             "id": "a31de1b302cdc5cf",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "wiki/sources/daggerheart-set-morva.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "daggerheart-set-morva"
             }
           }
         ]
@@ -40,7 +44,7 @@
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorador de archivos"
             }
           },
           {
@@ -57,7 +61,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Search"
+              "title": "Buscar"
             }
           },
           {
@@ -74,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 351.5
   },
   "right": {
     "id": "7092b65be1e76349",
@@ -177,15 +181,68 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
     }
   },
   "active": "a31de1b302cdc5cf",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "wiki/sources/daggerheart-campañas.md",
+    "wiki/sources/daggerheart-adversarios-oficiales.md",
+    "wiki/sources/claude-obsidian-ecosystem-research.md",
+    "wiki/domains/daggerheart/_index.md",
+    "wiki/sources/daggerheart-set-morva.md",
+    "tests/test_wiki_mode.py",
+    "tests/test_tiling_check.py",
+    "tests/test_wiki_lock.sh",
+    "tests/test_retrieve.py",
+    "tests/test_contextual_prefix.py",
+    "tests/test_concurrent_write.sh",
+    "tests/test_boundary_score.py",
+    "tests/test_bm25_index.py",
+    "tests/test_allocate_address.sh",
+    "tests",
+    "skills/wiki-mode/templates/lyt/moc-template.md",
+    "skills/wiki-mode/templates/lyt/atomic-template.md",
+    "skills/wiki-mode/templates/para/project-template.md",
+    "skills/wiki-mode/templates/para/resource-template.md",
+    "skills/wiki-mode/templates/para/area-template.md",
+    "skills/wiki-mode/templates/zettel/atomic-template.md",
+    "skills/wiki-fold/references/fold-template.md",
+    "skills/wiki/references/rest-api.md",
+    "skills/wiki/references/modes.md",
+    "skills/wiki/references/plugins.md",
+    "skills/wiki/references/mcp-setup.md",
+    "skills/wiki/references/git-setup.md",
+    "skills/canvas/references/canvas-spec.md",
+    "skills/wiki/references/frontmatter.md",
+    "skills/wiki/references/css-snippets.md",
+    "skills/autoresearch/references/program.md",
+    "skills/wiki-lint/SKILL.md",
+    "skills/wiki-query/SKILL.md",
+    "skills/wiki-fold/SKILL.md",
+    "skills/wiki-retrieve/SKILL.md",
+    "skills/wiki-mode/SKILL.md",
+    "wiki/Wiki Map.canvas",
+    "wiki/meta/wiki-graph-grow.gif",
+    "wiki/meta/workflow-loop.gif",
+    "wiki/meta/welcome-canvas.gif",
+    "wiki/meta/image-example-wiki-map-view.png",
+    "wiki/meta/image-example-graph-view.png",
+    "wiki/meta/dragonscale-mechanism-overview.svg",
+    "wiki/meta/dragonscale-mechanism-overview.png",
+    "wiki/meta/dragonscale-frontier-graph.svg",
+    "wiki/meta/dragonscale-frontier-graph.png",
+    "wiki/meta/dragonscale-6-test-flow.svg",
+    "wiki/canvases/claude-obsidian-presentation.canvas",
+    "wiki/canvases/welcome.canvas",
+    "wiki/canvases/youtube-explainer.canvas",
+    "wiki/canvases/main.canvas"
+  ]
 }

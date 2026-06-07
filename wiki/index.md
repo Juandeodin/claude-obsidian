@@ -23,7 +23,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-04-15 | Total pages: 34 | Sources ingested: 2
+Last updated: 2026-06-05 | Total pages: 47 | Sources ingested: 25
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -90,4 +90,22 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 
 ## Domains
 
-<!-- Add domain entries here after scaffold -->
+### Daggerheart (TTRPG)
+
+Hub: [[domains/daggerheart/_index|Daggerheart Domain Index]]
+
+**Conceptos:**
+- [[Daggerheart]] — sistema base: dados de dualidad, Hope/Fear, mecánicas core
+- [[Sistema de Puntos de Batalla]] — fórmula (3×PJ)+2, costes por tipo de adversario
+- [[Tipos de Adversarios Daggerheart]] — 10 tipos: Minion → Solo, con Battle Point costs
+- [[Dominios Daggerheart]] — tier list S→C de los 9 dominios de cartas
+
+**Fuentes:**
+- [[daggerheart-adversarios-oficiales]] — bestiario T1–T4 (4 archivos, cientos de adversarios)
+- [[daggerheart-adversarios-inventados]] — Velk el Forsaken, Avelin Khoras (homebrew)
+- [[daggerheart-campañas]] — El Fin de Branneth (grimdark L1), Riftmas (Christmas), Sablewood (quickstart)
+- [[daggerheart-equipamiento]] — armas, armaduras, 60 items, 60 consumibles, precios
+- [[daggerheart-encuentros]] — ambientes oficiales T1–T4 + Saloon Polvoriento + Templo Ecos (homebrew)
+- [[daggerheart-mecanicas-nuevas]] — sueños, descanso malo, duelos/daño localizado (Flashing Blades adaptado)
+- [[daggerheart-set-morva]] — Set T3–T4 de Morva: 6 piezas, 2 consumibles, set bonuses (homebrew diosa de la sangre)
+- [[daggerheart-fvtt-statblock-importer]] — módulo FVTT dh-statblock-importer: formatos de importación para adversarios, ambientes, armas, armaduras, features, domain cards; prompt mágico de IA incluido

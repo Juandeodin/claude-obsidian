@@ -1,0 +1,509 @@
+{
+  "name": "Instructions",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Adversaries",
+      "type": "text",
+      "_id": "nlrsgNbZXTGn1nts",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Adversaries</h2><hr data-path-to-node=\"5\"><h3 data-path-to-node=\"6\">📋 Structure Layout</h3><blockquote data-path-to-node=\"7\"><p data-path-to-node=\"7,0\">Use the following format exactly as shown to ensure the module processes the data correctly.</p><div class=\"code-block-decoration header-formatted gds-title-s ng-tns-c1034053691-41 ng-star-inserted\"><p></p></div><div class=\"formatted-code-block-internal-container ng-tns-c1034053691-41\"><div class=\"animated-opacity ng-tns-c1034053691-41\"><pre class=\"ng-tns-c1034053691-41\"><code>[ADVERSARY NAME]\nTier [X] [Type]\n[Description text...]\nMotives &amp; Tactics: [Motive 1, Motive 2...]\nDifficulty: [X] | HP: [X] | Stress: [X] | Thresholds: [Major]/[Severe]\nATK: [+/-X] | [Weapon Name]: [Range] | [Damage Formula] [Type]\nExperience: [Name] [+X]\nFEATURES\n[Feature Name] - [Passive/Action/Reaction]: [Description...]\n</code></pre></div></div></blockquote><hr data-path-to-node=\"9\"><h3 data-path-to-node=\"10\">🔍 Key Fields Breakdown</h3><ul data-path-to-node=\"11\"><li><p data-path-to-node=\"11,0,0\"><strong data-path-to-node=\"11,0,0\" data-index-in-node=\"0\">Name:</strong> Must be the very first line of the text.</p></li><li><p data-path-to-node=\"11,1,0\"><strong data-path-to-node=\"11,1,0\" data-index-in-node=\"0\">Tier &amp; Type:</strong> The second line must follow the format <code data-path-to-node=\"11,1,0\" data-index-in-node=\"52\">Tier X Type</code>.</p><ul data-path-to-node=\"11,1,1\"><li><p data-path-to-node=\"11,1,1,0,0\"><em data-path-to-node=\"11,1,1,0,0\" data-index-in-node=\"0\">Standard:</em> <code data-path-to-node=\"11,1,1,0,0\" data-index-in-node=\"10\">Tier 1 Solo</code></p></li><li><p data-path-to-node=\"11,1,1,1,0\"><em data-path-to-node=\"11,1,1,1,0\" data-index-in-node=\"0\">Horde:</em> <code data-path-to-node=\"11,1,1,1,0\" data-index-in-node=\"7\">Tier 2 Horde (5/HP)</code> (The module automatically extracts the Horde HP).</p></li></ul></li><li><p data-path-to-node=\"11,2,0\"><strong data-path-to-node=\"11,2,0\" data-index-in-node=\"0\">Stats:</strong> Can be on a single line or separated by <code data-path-to-node=\"11,2,0\" data-index-in-node=\"47\">|</code>.</p><ul data-path-to-node=\"11,2,1\"><li><p data-path-to-node=\"11,2,1,0,0\"><strong data-path-to-node=\"11,2,1,0,0\" data-index-in-node=\"0\">Difficulty:</strong> <code data-path-to-node=\"11,2,1,0,0\" data-index-in-node=\"12\">Difficulty: 12</code> (Handles typos like \"Diffi culty\").</p></li><li><p data-path-to-node=\"11,2,1,1,0\"><strong data-path-to-node=\"11,2,1,1,0\" data-index-in-node=\"0\">HP / Stress:</strong> <code data-path-to-node=\"11,2,1,1,0\" data-index-in-node=\"13\">HP: 5</code> | <code data-path-to-node=\"11,2,1,1,0\" data-index-in-node=\"21\">Stress: 3</code>.</p></li><li><p data-path-to-node=\"11,2,1,2,0\"><strong data-path-to-node=\"11,2,1,2,0\" data-index-in-node=\"0\">Thresholds:</strong> <code data-path-to-node=\"11,2,1,2,0\" data-index-in-node=\"12\">Thresholds: 6/12</code> (Major/Severe).</p></li></ul></li><li><p data-path-to-node=\"11,3,0\"><strong data-path-to-node=\"11,3,0\" data-index-in-node=\"0\">Attack:</strong></p><ul data-path-to-node=\"11,3,1\"><li><p data-path-to-node=\"11,3,1,0,0\"><strong data-path-to-node=\"11,3,1,0,0\" data-index-in-node=\"0\">Bonus:</strong> <code data-path-to-node=\"11,3,1,0,0\" data-index-in-node=\"7\">ATK: +3</code> or <code data-path-to-node=\"11,3,1,0,0\" data-index-in-node=\"18\">ATK: -1</code>.</p></li><li><p data-path-to-node=\"11,3,1,1,0\"><strong data-path-to-node=\"11,3,1,1,0\" data-index-in-node=\"0\">Range:</strong> Valid ranges are <em data-path-to-node=\"11,3,1,1,0\" data-index-in-node=\"24\">Very Close, Close, Far, Melee, Very Far</em>.</p></li><li><p data-path-to-node=\"11,3,1,2,0\"><strong data-path-to-node=\"11,3,1,2,0\" data-index-in-node=\"0\">Damage:</strong> <code data-path-to-node=\"11,3,1,2,0\" data-index-in-node=\"8\">1d8+2 physical</code> or <code data-path-to-node=\"11,3,1,2,0\" data-index-in-node=\"26\">3 magical</code>.</p><ul data-path-to-node=\"11,3,1,2,1\"><li><p data-path-to-node=\"11,3,1,2,1,0,0\"><em data-path-to-node=\"11,3,1,2,1,0,0\" data-index-in-node=\"0\">Supported Types:</em> physical (phy), magical (mag).</p></li></ul></li></ul></li><li><p data-path-to-node=\"11,4,0\"><strong data-path-to-node=\"11,4,0\" data-index-in-node=\"0\">Experiences:</strong> <code data-path-to-node=\"11,4,0\" data-index-in-node=\"13\">Experience: Tracker +2, Ancient Knowledge +1</code>.</p></li></ul><hr data-path-to-node=\"12\"><h3 data-path-to-node=\"13\">💡 Example (Adversary)</h3><div class=\"code-block ng-tns-c1034053691-42 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation\" style=\"display:block\" data-hveid=\"0\" data-ved=\"0CAAQhtANahgKEwj9y--NsKSSAxUAAAAAHQAAAAAQhQE\"><div class=\"code-block-decoration header-formatted gds-title-s ng-tns-c1034053691-42 ng-star-inserted\"><p></p></div><div class=\"formatted-code-block-internal-container ng-tns-c1034053691-42\"><div class=\"animated-opacity ng-tns-c1034053691-42\"><pre class=\"ng-tns-c1034053691-42\"><code>CAVE OGRE\nTier 1 Solo\nA massive humanoid who sees all sapient life as food.\nMotives &amp; Tactics: Bite off heads, feast, rip limbs, stomp,\nthrow enemies\nDiffi culty: 13 | Thresholds: 8/15 | HP: 8 | Stress: 3\nATK: +1 | Club: Very Close | 1d10+2 phy\nExperience: Throw +2\nFEATURES\nRamp Up - Passive: You must spend a Fear to spotlight the Ogre.\nWhile spotlighted, they can make their standard attack against\nall targets within range.\nBone Breaker - Passive: The Ogre’s attacks deal direct damage.\nHail of Boulders - Action: Mark a Stress to pick up heavy objects\nand throw them at all targets in front of the Ogre within Far\nrange. Make an attack against these targets. Targets the Ogre\nsucceeds against take 1d10+2 physical damage. If they succeed\nagainst more than one target, you gain a Fear.\nRampaging Fury - Reaction: When the Ogre marks 2 or more HP,\nthey can rampage. Move the Ogre to a point within Close range\nand deal 2d6+3 direct physical damage to all targets in their\npath.\n</code></pre></div></div></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 200000,
+      "name": "Environment",
+      "type": "text",
+      "_id": "fAxQ9BhNIrtqrrsp",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Environment</h2><hr data-path-to-node=\"4\"><h3 data-path-to-node=\"5\">📋 Structure Layout</h3><blockquote data-path-to-node=\"6\"><p data-path-to-node=\"6,0\">Use this structure for non-combat or scene-based challenges.</p><div class=\"code-block-decoration header-formatted gds-title-s ng-tns-c1034053691-54 ng-star-inserted\"><p></p></div><div class=\"formatted-code-block-internal-container ng-tns-c1034053691-54\"><div class=\"animated-opacity ng-tns-c1034053691-54\"><pre class=\"ng-tns-c1034053691-54\"><code>[ENVIRONMENT NAME]\nTier [X] [Environment Type]\n[Description text...]\nImpulses: [Impulse 1, Impulse 2...]\nDifficulty: [X]\nPotential Adversaries: [Group Name] ([Actor1], [Actor2]), [Group B] ([Actor3])\nFEATURES\n[Feature Name] - [Passive/Action/Reaction]: [Description...]</code></pre></div></div></blockquote><hr data-path-to-node=\"8\"><h3 data-path-to-node=\"9\">🔍 Key Fields Breakdown</h3><ul data-path-to-node=\"10\"><li><p data-path-to-node=\"10,0,0\"><strong data-path-to-node=\"10,0,0\" data-index-in-node=\"0\">Type:</strong> Example: <code data-path-to-node=\"10,0,0\" data-index-in-node=\"15\">Tier 1 Exploration</code>.</p></li><li><p data-path-to-node=\"10,1,0\"><strong data-path-to-node=\"10,1,0\" data-index-in-node=\"0\">Impulses:</strong> Replaces \"Motives &amp; Tactics\". Example: <code data-path-to-node=\"10,1,0\" data-index-in-node=\"49\">Impulses: Confuse the explorers, Shift the path</code>.</p></li><li><p data-path-to-node=\"10,2,0\"><strong data-path-to-node=\"10,2,0\" data-index-in-node=\"0\">Potential Adversaries:</strong> Parses groups of actors to help populate the scene.</p><ul data-path-to-node=\"10,2,1\"><li><p data-path-to-node=\"10,2,1,0,0\"><em data-path-to-node=\"10,2,1,0,0\" data-index-in-node=\"0\">Format:</em> <code data-path-to-node=\"10,2,1,0,0\" data-index-in-node=\"8\">GroupName (ActorName, ActorName)</code></p></li><li><p data-path-to-node=\"10,2,1,1,0\"><em data-path-to-node=\"10,2,1,1,0\" data-index-in-node=\"0\">Behavior:</em> The module looks up these names in your configured <strong data-path-to-node=\"10,2,1,1,0\" data-index-in-node=\"61\">Actor Compendiums</strong> (e.g., <code data-path-to-node=\"10,2,1,1,0\" data-index-in-node=\"86\">daggerheart.adversaries</code>) and links them.</p></li></ul></li><li><p data-path-to-node=\"10,3,0\"><strong data-path-to-node=\"10,3,0\" data-index-in-node=\"0\">Features:</strong> Bullet points (<code data-path-to-node=\"10,3,0\" data-index-in-node=\"25\">•</code> or <code data-path-to-node=\"10,3,0\" data-index-in-node=\"30\">-</code>) in descriptions are automatically converted to HTML lists for the Foundry sheet.</p></li></ul><hr data-path-to-node=\"11\"><h3 data-path-to-node=\"12\">💡 Example (Environment)</h3><div class=\"code-block ng-tns-c1034053691-55 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation\" style=\"display:block\" data-hveid=\"0\" data-ved=\"0CAAQhtANahgKEwj9y--NsKSSAxUAAAAAHQAAAAAQmQE\"><div class=\"formatted-code-block-internal-container ng-tns-c1034053691-55\"><div class=\"animated-opacity ng-tns-c1034053691-55\"><pre class=\"ng-tns-c1034053691-55\"><code>ABANDONED GROVE\nTier 1 Exploration\nA former druidic grove lying fallow and fully reclaimed by nature.\nImpulses: Draw in the curious, echo the past\nDifficulty: 11\nPotential Adversaries: Beasts (Bear, Dire Wolf), Guardians (Treant, Dryad)\nFEATURES\nOvergrown Battlefield - Passive: There has been a battle here. A PC can make an Instinct Roll to investigate.\n• Traces of a battle litter the ground.\n• A moss-covered tree is actually a corpse.\nBarbed Vines - Action: Pick a point within the grove. Targets take 1d8+3 physical damage.</code></pre></div></div></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 300000,
+      "name": "Loot",
+      "type": "text",
+      "_id": "vlcNkeXV3hQTZclx",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Loot</h1><p></p><h3>📋 Structure Layout</h3><p>Use the following format exactly as shown. For batch importing, separate each item with <strong>one empty line</strong>.</p><pre><code>[ITEM NAME]\n[Description text...]\n[More description text...]\n</code></pre><p></p><h3>🔍 Key Fields Breakdown</h3><ul><li><p><strong>Name:</strong> Must be the <strong>very first line</strong> of the item block.</p></li><li><p><strong>Description:</strong> All lines following the name are combined into the description.</p></li><li><p><strong>Batching:</strong> To import multiple items at once, leave at least one empty line between them.</p></li></ul><p></p><h3>💡 Example (Loot)</h3><pre><code>Ancient Golden Chalice\nA heavy goblet encrusted with rubies, likely from the Old Era.\nIt hums slightly when touched.\n\nIron Strongbox\nA rusted box containing 50 gold pieces and a strange map.\n</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 400000,
+      "name": "Consumable",
+      "type": "text",
+      "_id": "nuyINYV4GIjtC1lF",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Consumables</h1><p></p><h3>📋 Structure Layout</h3><p>Use the following format exactly as shown. For batch importing, separate each item with <strong>one empty line</strong>.</p><pre><code>[CONSUMABLE NAME]\n[Description text...]\n[Effect details...]</code></pre><p></p><h3>🔍 Key Fields Breakdown</h3><ul><li><p><strong>Name:</strong> Must be the <strong>very first line</strong> of the item block.</p></li><li><p><strong>Description:</strong> All lines following the name are combined into the description.</p></li><li><p><strong>Batching:</strong> To import multiple items at once, leave at least one empty line between them.</p></li></ul><p></p><h3>💡 Example (Consumable)</h3><pre><code>Potion of Minor Healing\nRestores 2 Hit Points or clears 1 Stress when consumed.\nTastes like strawberries.\n\nElixir of Stone\nGain +2 Armor Slots until next rest. Your skin turns grey and hard.</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 500000,
+      "name": "How to Use Unformatted Stats",
+      "type": "text",
+      "_id": "Tulbfr9sCYlhHEzA",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1 data-path-to-node=\"2\">How to Use Unformatted Stats</h1><p data-path-to-node=\"3\">The <strong data-path-to-node=\"3\" data-index-in-node=\"4\">Statblock Importer</strong> is a strict parser—it expects data in a specific order. However, real-world data (PDF copy-pastes, homebrew notes) is often messy. Instead of fixing it manually, use an AI (like me) to clean it up instantly.</p><hr data-path-to-node=\"4\"><h3 data-path-to-node=\"5\">🔄 The Workflow</h3><ol data-path-to-node=\"6\"><li><p data-path-to-node=\"6,0,0\"><strong data-path-to-node=\"6,0,0\" data-index-in-node=\"0\">Copy</strong> your messy/raw text.</p></li><li><p data-path-to-node=\"6,1,0\"><strong data-path-to-node=\"6,1,0\" data-index-in-node=\"0\">Paste</strong> it into your AI of choice along with the <strong data-path-to-node=\"6,1,0\" data-index-in-node=\"47\">\"Magic Prompt\"</strong> below.</p></li><li><p data-path-to-node=\"6,2,0\"><strong data-path-to-node=\"6,2,0\" data-index-in-node=\"0\">Copy</strong> the clean output and <strong data-path-to-node=\"6,2,0\" data-index-in-node=\"26\">Paste</strong> it into the Foundry module.</p></li></ol><hr data-path-to-node=\"7\"><p></p><h3 data-path-to-node=\"8\">🔮 The Magic Prompt</h3><blockquote data-path-to-node=\"9\"><p data-path-to-node=\"9,0\">Copy and save the block below. Paste this followed by your raw text whenever you need to import a statblock.</p><div class=\"code-block-decoration header-formatted gds-title-s ng-tns-c1034053691-67 ng-star-inserted\"><div class=\"buttons ng-tns-c1034053691-67 ng-star-inserted\"><p></p></div></div><div class=\"formatted-code-block-internal-container ng-tns-c1034053691-67\"><div class=\"animated-opacity ng-tns-c1034053691-67\"><pre class=\"ng-tns-c1034053691-67\"><code>Role: You are a Daggerheart Statblock Formatter.\nTask: Convert the provided \"Raw Text\" into the strict format required by the Importer module.\nConstraint: Output ONLY the formatted text block. Do not add conversational text.\n\nFormatting Rules:\n1. Name: First line MUST be the name.\n2. Meta: Second line MUST be \"Tier X Type\" (e.g., Tier 1 Solo).\n3. Line Breaks: Force a new line after Name, Meta, Description, and before/after each Feature.\n4. Blocks: Use Environment Format for Exploration, Social, Traversal, or Event. Otherwise, use Adversary Format.\n5. Stats: Keep stats on separate lines or separated by \"|\".\n6. Features: List under header FEATURES. Format: Name - Type: Description.\n7. Damage: Use \"Dice+Mod Type\" or \"Value Type\". Use \"phy\" for physical or \"mag\" for magical.\n\nTarget Formats:\n\n[ADVERSARY]\n{Name}\nTier {X} {Type}\n{Description}\nMotives &amp; Tactics: {Motive 1, Motive 2...}\nDifficulty: {X} | HP: {X} | Stress: {X} | Thresholds: {Major}/{Severe}\nATK: {Signed Bonus} | {Weapon}: {Range} | {Damage Formula} {Type}\nExperience: {Name} {Bonus}\nFEATURES\n{Feature Name} - {Type}: {Description}\n\n[ENVIRONMENT]\n{Name}\nTier {X} {Type}\n{Description}\nImpulses: {Impulse 1...}\nDifficulty: {X}\nPotential Adversaries: {Group} ({Actor1}, {Actor2})\nFEATURES\n{Feature Name} - {Type}: {Description}\n\nRaw Text to Convert:\n[PASTE YOUR TEXT HERE]\n</code></pre></div></div></blockquote><hr data-path-to-node=\"11\"><p></p><h3 data-path-to-node=\"12\">⚠️ Troubleshooting AI Errors</h3><p data-path-to-node=\"13\">If the parser fails, check the following:</p><ul data-path-to-node=\"14\"><li><p data-path-to-node=\"14,0,0\"><strong data-path-to-node=\"14,0,0\" data-index-in-node=\"0\">Line Breaks:</strong> Ensure the <strong data-path-to-node=\"14,0,0\" data-index-in-node=\"24\">Name</strong>, <strong data-path-to-node=\"14,0,0\" data-index-in-node=\"30\">Tier</strong>, and <strong data-path-to-node=\"14,0,0\" data-index-in-node=\"40\">Motives/Impulses</strong> are not merged into the description.</p></li><li><p data-path-to-node=\"14,1,0\"><strong data-path-to-node=\"14,1,0\" data-index-in-node=\"0\">Damage Types:</strong> Ensure they are written as <code data-path-to-node=\"14,1,0\" data-index-in-node=\"41\">phy</code> or <code data-path-to-node=\"14,1,0\" data-index-in-node=\"48\">mag</code>.</p></li></ul><p data-path-to-node=\"15\"><strong data-path-to-node=\"15\" data-index-in-node=\"0\">The Quick Fix:</strong> If the AI output is messy, tell it:</p><blockquote data-path-to-node=\"16\"><p data-path-to-node=\"16,0\"><em data-path-to-node=\"16,0\" data-index-in-node=\"0\">\"You forgot the line breaks. Put Name, Tier, Description, and Motives on separate lines.\"</em></p></blockquote><hr data-path-to-node=\"17\"><p></p><h3 data-path-to-node=\"18\">📝 Example</h3><p data-path-to-node=\"19\"></p><p data-path-to-node=\"19\"><strong data-path-to-node=\"19\" data-index-in-node=\"0\">Input (Raw PDF):</strong> </p><p data-path-to-node=\"19\"><code data-path-to-node=\"19\" data-index-in-node=\"17\">ABANDONED GROVE Tier 1 Exploration. A former druidic <br>grove... Impulses: Draw in the curious... Diffi culty: 11</code></p><p data-path-to-node=\"20\"></p><p data-path-to-node=\"20\"><strong data-path-to-node=\"20\" data-index-in-node=\"0\">Output (Cleaned):</strong></p><div class=\"code-block ng-tns-c1034053691-68 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation\" style=\"display:block\" data-hveid=\"0\" data-ved=\"0CAAQhtANahgKEwj9y--NsKSSAxUAAAAAHQAAAAAQtgE\"><div class=\"formatted-code-block-internal-container ng-tns-c1034053691-68\"><div class=\"animated-opacity ng-tns-c1034053691-68\"><pre class=\"ng-tns-c1034053691-68\"><code>ABANDONED GROVE\nTier 1 Exploration\nA former druidic grove lying fallow and fully reclaimed by nature.\nImpulses: Draw in the curious, echo the past\nDifficulty: 11</code></pre></div></div></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 450000,
+      "name": "Weapon",
+      "type": "text",
+      "_id": "6v8fr6yfNI4a9OUL",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Weapons</h1><p></p><h3>📋 Structure Layout</h3><p>Use the following format exactly as shown. For batch importing, separate each item with <strong>one empty line</strong>.</p><pre><code>Tier [X] [WEAPON NAME] [Trait] [Range] [Damage] [Burden] [Feature]\n[Description text...]</code></pre><p></p><h3>🔍 Key Fields Breakdown</h3><ul><li><p><strong>First Line Structure:</strong> The first line must contain <strong>all</strong> the mechanical statistics in the specific order:</p><ol><li><p><strong>Tier (Optional):</strong> <code>Tier 1</code>, <code>Tier 2</code>, etc. If omitted, defaults to Tier 1.</p></li><li><p><strong>Name:</strong> Everything before the Trait. e.g., <code>Broadsword</code>, <code>Recall Dagger</code>.</p></li><li><p><strong>Trait:</strong> One of the following: <code>Agility</code>, <code>Finesse</code>, <code>Strength</code>, <code>Knowledge</code>, <code>Presence</code>, <code>Instinct</code>.</p></li><li><p><strong>Range:</strong> One of the following: <code>Melee</code>, <code>Very Close</code>, <code>Close</code>, <code>Far</code>, <code>Very Far</code>.</p></li><li><p><strong>Damage:</strong> Dice notation followed by type. e.g., <code>d8 phy</code>, <code>1d10+2 mag</code>, <code>d6 phy/mag</code>.</p><ul><li><p>Supported dice: d4, d6, d8, d10, d12, d20.</p></li><li><p>Supported types: <code>phy</code> (physical), <code>mag</code> (magical).</p></li></ul></li><li><p><strong>Burden:</strong> <code>One-Handed</code> or <code>Two-Handed</code>.</p></li><li><p><strong>Feature (Optional):</strong> Any text remaining on the first line after Burden is treated as the weapon's feature name/short description.</p></li></ol></li><li><p><strong>Description:</strong> All lines following the first line are combined into the full description.</p></li></ul><p></p><h3>💡 Examples (Weapon)</h3><p></p><p><strong>Simple Sword:</strong></p><pre><code>Tier 1 Broadsword Strength Melee d10 phy Two-Handed\nA heavy blade favored by knights.</code></pre><p></p><p><strong>Complex Magic Weapon:</strong></p><pre><code>Tier 2 Nightblade Finesse Close d8+2 mag One-Handed Shadowstep: Teleport to target on hit.\nThis blade seems to be made of solidified shadow.\nIt feels cold to the touch.</code></pre><p></p><p><strong>Crossbow (No Tier specified):</strong></p><pre><code>Heavy Crossbow Agility Far d10 phy Two-Handed Piercing: Ignores 1 armor.\nRequires a moment to reload.</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 425000,
+      "name": "Armor",
+      "type": "text",
+      "_id": "lvHdUjqE5GMmApWZ",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Armor</h1><p></p><h3>📋 Structure Layout</h3><p>Use the following format exactly as shown. For batch importing, separate each item with <strong>one empty line</strong>.</p><pre><code>Tier [X] [ARMOR NAME] [Base Thresholds] [Base Score] [Feature]\n[Description text...]\n</code></pre><p></p><h3>🔍 Key Fields Breakdown</h3><ul><li><p><strong>First Line Structure:</strong> The first line must contain <strong>all</strong> the mechanical statistics in the specific order:</p><ol><li><p><strong>Tier (Optional):</strong> <code>Tier 1</code>, <code>Tier 2</code>, etc. If omitted, defaults to Tier 1.</p></li><li><p><strong>Name:</strong> Everything before the Threshold numbers. e.g., <code>Improved Gambeson</code>, <code>Elundrian Chain Armor</code>.</p></li><li><p><strong>Base Thresholds:</strong> Two integer numbers separated by a slash. e.g., <code>7 / 16</code> or <code>13/28</code>.</p><ul><li><p>The first number is mapped to <strong>Major Threshold</strong>.</p></li><li><p>The second number is mapped to <strong>Severe Threshold</strong>.</p></li></ul></li><li><p><strong>Base Score:</strong> A single integer number representing the Armor Score value. e.g., <code>4</code>, <code>5</code>.</p></li><li><p><strong>Feature (Optional):</strong> Any text remaining on the first line after the <em>Base Score</em> is treated as the armor's feature.</p><ul><li><p>Typical format: <code>Feature Name: Description</code>. e.g., <code>Heavy: -1 to Evasion</code>.</p></li></ul></li></ol></li><li><p><strong>Description:</strong> All lines following the first line are combined into the full description.</p></li></ul><p></p><h3>💡 Examples (Armor)</h3><p></p><p><strong>Standard Armor (No Tier specified):</strong></p><pre><code>Improved Gambeson Armor 7 / 16 4 Flexible: +1 to Evasion\nA sturdy padded jacket reinforced with rivets.</code></pre><p></p><p><strong>Tier 2 Armor:</strong></p><pre><code>Tier 2 Improved Chainmail Armor 11 / 24 5 Heavy: -1 to Evasion\nInterlocking metal rings form this protective mesh.\nIt jingles slightly when you move.</code></pre><p></p><p><strong>Complex Magic Armor:</strong></p><pre><code>Elundrian Chain Armor 9 / 21 4 Warded: You reduce incoming magic damage by your Armor Score before applying it to your damage thresholds.\nForged by the ancient elves, this chainmail glows with a faint blue light.</code></pre><p></p><p><strong>High Tier Heavy Armor:</strong></p><pre><code>Tier 3 Improved Full Plate Armor 13 / 28 5 Very Heavy: -2 to Evasion; -1 to Agility\nA masterwork of steel plates covering the entire body.</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 475000,
+      "name": "Feature",
+      "type": "text",
+      "_id": "BcLq3PdLENjijqLI",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Features</h1><p></p><h3>📋 Structure Layout</h3><p>Use the following format exactly as shown. For batch importing, separate each item with <strong>one empty line</strong>.</p><pre><code>[FEATURE NAME] - [Action Type]\n[Description text...]</code></pre><p></p><h3>🔍 Key Fields Breakdown</h3><ul><li><p><strong>First Line Structure:</strong> The first line contains the name and optionally the type of the feature.</p><ol><li><p><strong>Name:</strong> Everything before the hyphen (<code>-</code>). e.g., <code>True Attack</code>, <code>Iron Skin</code>.</p></li><li><p><strong>Action Type (Optional):</strong> Specifies the form of the feature. Must be one of:</p><ul><li><p><code>Action</code></p></li><li><p><code>Reaction</code></p></li><li><p><code>Passive</code></p></li><li><p>If omitted, the feature is created without a specific form.</p></li></ul></li></ol></li><li><p><strong>Description:</strong> All lines following the first line are combined into the full description.</p></li></ul><p></p><h3>💡 Examples (Feature)</h3><p></p><p><strong>Action Feature:</strong></p><pre><code>True Attack - Action\nYou attack with advantage.</code></pre><p></p><p><strong>Passive Feature:</strong></p><pre><code>Iron Will - Passive\nYou have resistance to Fear effects.\nYour mind is a fortress.</code></pre><p></p><p><strong>Reaction Feature:</strong></p><pre><code>Counterspell - Reaction\nWhen a creature you can see casts a spell, you can attempt to interrupt it.</code></pre><p></p><p><strong>Simple Feature (No Type):</strong></p><pre><code>Hidden Pockets\nYou can conceal small items on your person with ease.</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 487500,
+      "name": "Domain Card",
+      "type": "text",
+      "_id": "VXRK8rb5UBdOOLa2",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Domain Cards</h1><p></p><h3>📋 Structure Layout</h3><p>Use the following format exactly as shown. For batch importing, separate each item with <strong>one empty line</strong>.</p><pre><code>[CARD NAME]\nLevel [X] [DOMAIN] [TYPE]\nRecall Cost: [Y]\n[Description text...]</code></pre><p></p><h3>🔍 Key Fields Breakdown</h3><ul><li><p><strong>First Line:</strong> The name of the Domain Card. e.g., <code>Arcane Blast</code>, <code>Healing Touch</code>.</p></li><li><p><strong>Second Line:</strong> Contains Level, Domain, and Type.</p><ul><li><p><strong>Level:</strong> An integer from 1 to 10. (e.g., <code>Level 1</code>)</p></li><li><p><strong>Domain:</strong> The name of the domain (string). e.g., <code>Blade</code>, <code>Codex</code>, <code>Splendor</code>.</p></li><li><p><strong>Type:</strong> The type of card. Must be one of:</p><ul><li><p><code>spell</code></p></li><li><p><code>ability</code></p></li><li><p><code>grimoire</code></p></li></ul></li></ul></li><li><p><strong>Third Line:</strong></p><ul><li><p><strong>Recall Cost:</strong> An integer from 0 to 20. Format must be <code>Recall Cost: Y</code>.</p></li></ul></li><li><p><strong>Description:</strong> All lines following the Recall Cost line are combined into the full description of the card.</p></li></ul><p></p><h3>💡 Examples (Domain Card)</h3><p></p><p><strong>Spell Card:</strong></p><pre><code>Fireball\nLevel 3 Codex Spell\nRecall Cost: 2\nYou unleash a massive ball of fire at your enemies.\nDeal 3d8 magic damage to all enemies in Close range.</code></pre><p></p><p><strong>Ability Card:</strong></p><pre><code>Battle Cry\nLevel 1 Blade Ability\nRecall Cost: 1\nYou shout with such ferocity that your allies feel emboldened.\nAll allies within Far range gain a Hope.</code></pre><p></p><p><strong>Grimoire Card:</strong></p><pre><code>Book of Shadows\nLevel 5 Midnight Grimoire\nRecall Cost: 2\nWild Flame: Make a Spellcast Roll against up to three adversaries within Melee range. Targets you succeed against take 2d6 magic damage and must mark a Stress as flames erupt from your hand.\nMagic Hand: You conjure a magical hand with the same size and strength as your own within Far range.\nMysterious Mist: Make a Spellcast Roll (13) to cast a temporary thick fog that gathers in a stationary area within Very Close range. The fog heavily obscures this area and everything in it.</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 600000,
+      "name": "+Features",
+      "type": "text",
+      "_id": "wvgvxX1ksmUL2Ahj",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Enabling this toggle when importing an adversary or environment will also create the imported features within the items directory.</p><p>Check the folders \"✨ Adversary Features\" e \"✨ Environment Features\".</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 700000,
+      "name": "Action Creation Rules",
+      "type": "text",
+      "_id": "PYH8ERKOLTKJINYT",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Feature Action Detection Rules</h1><p>When importing features, the system automatically detects certain patterns in the description text and creates corresponding action buttons on the feature. This allows for quick dice rolls and resource tracking directly from the feature sheet.</p><hr><h2>Detected Patterns</h2><h3>1. Mark Stress</h3><p><strong>Pattern:</strong> <code>mark stress</code>, <code>mark a stress</code>, <code>mark 1 stress</code>, <code>mark 2 stress</code>, etc.</p><p>Creates an action button that costs Stress to activate. The number of stress is extracted from the text (defaults to 1 if not specified).</p><blockquote><p><strong>Examples:</strong></p><ul><li>\"Mark a Stress to gain advantage\" → Creates \"Mark Stress\" action (costs 1 stress)</li><li>\"Mark 2 Stress to teleport\" → Creates \"Mark 2 Stress\" action (costs 2 stress)</li></ul></blockquote><hr><h3>2. Spend Fear</h3><p><strong>Pattern:</strong> <code>spend fear</code>, <code>spend a fear</code>, <code>spend 1 fear</code>, <code>spend 2 fear</code>, etc.</p><p>Creates an action button that costs Fear to activate. The number of fear is extracted from the text (defaults to 1 if not specified).</p><blockquote><p><strong>Examples:</strong></p><ul><li>\"Spend a Fear to reroll\" → Creates \"Spend Fear\" action (costs 1 fear)</li><li>\"Spend 3 Fear to summon\" → Creates \"Spend 3 Fear\" action (costs 3 fear)</li></ul></blockquote><hr><h3>3. Trait Reaction Roll</h3><p><strong>Pattern:</strong> <code>{Trait} Reaction Roll</code></p><p>Creates an action button that prompts the target to make a reaction roll using the specified trait.</p><p><strong>Supported traits:</strong> Strength, Agility, Finesse, Instinct, Presence, Knowledge.</p><blockquote><p><strong>Examples:</strong></p><ul><li>\"Target makes a Strength Reaction Roll\" → Creates \"Strength Reaction Roll\" action</li><li>\"Agility Reaction Roll to avoid\" → Creates \"Agility Reaction Roll\" action</li></ul></blockquote><hr><h3>4. Make an Attack</h3><p><strong>Pattern:</strong> <code>make an attack</code>, <code>make a standard attack</code>, <code>make an attack roll</code></p><p>Creates an action button configured as an attack roll.</p><blockquote><p><strong>Examples:</strong></p><ul><li>\"You may make an attack\" → Creates \"Attack\" action</li><li>\"Make a standard attack against the target\" → Creates \"Attack\" action</li></ul></blockquote><hr><h3>5. Wrapping Dice in Descriptions</h3><p><strong>Pattern:</strong> <code>XdY</code> or <code>XdY+Z</code> or <code>XdY-Z</code></p><p>The system automatically wraps ALL dice formulas found in any description with the Foundry inline roll format <code>[[/r ]]</code>, regardless of context.</p><blockquote><p><strong>Examples:</strong></p><ul><li>\"Deal 1d10 damage\" → \"Deal [[/r 1d10]] damage\"</li><li>\"Take 2d6+3 fire damage\" → \"Take [[/r 2d6+3]] fire damage\"</li><li>\"Suffer 1d8-2 stress\" → \"Suffer [[/r 1d8-2]] stress\"</li><li>\"3d4 + 8 physical damage\" → \"[[/r 3d4+8]] physical damage\"</li></ul></blockquote><hr><h3>6. Damage Actions</h3><p><strong>Pattern:</strong> Detects damage type and direct flag from description text containing \"damage\".</p><p>When the description mentions \"damage\" along with dice formulas (like <code>2d6</code>, <code>1d10+3</code>), the system creates a clickable damage action button.</p><h4>Damage Type Detection</h4><p>The system checks for these keywords in order:</p><ol><li><code>direct magic damage</code> → <strong>type: magical, direct: true</strong></li><li><code>direct physical damage</code> → <strong>type: physical, direct: true</strong></li><li><code>direct damage</code> → <strong>type: physical, direct: true</strong></li><li><code>magic damage</code> → <strong>type: magical, direct: false</strong></li><li><code>physical damage</code> → <strong>type: physical, direct: false</strong></li><li><code>damage</code> (default) → <strong>type: physical, direct: false</strong></li></ol><h4>Examples</h4><table border=\"1\"><thead><tr><th>Description</th><th>Action Created</th><th>Damage Type</th><th>Direct</th></tr></thead><tbody><tr><td>\"deal 3d4+8 physical damage\"</td><td>Damage (3d4+8)</td><td>physical</td><td>false</td></tr><tr><td>\"take 1d12+1 direct magic damage\"</td><td>Damage (1d12+1)</td><td>magical</td><td>true</td></tr><tr><td>\"on success, deal 2d6 damage\"</td><td>Damage (2d6)</td><td>physical</td><td>false</td></tr><tr><td>\"inflict 1d8 direct damage\"</td><td>Damage (1d8)</td><td>physical</td><td>true</td></tr></tbody></table><hr><h2>Notes</h2><ul><li>Multiple actions can be detected from a single description.</li><li>Detection is case-insensitive.</li><li>Dice formulas are wrapped regardless of whether a damage action is created.</li></ul><h2></h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 800000,
+      "name": "Support",
+      "type": "text",
+      "_id": "raAqi4B3CwBTVesZ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>If you need support talk to me at this <a href=\"https://discord.com/channels/1374793429191491725/1464356204179361812\">Discord</a></p><p>You can also use github with <a href=\"https://github.com/brunocalado/dh-statblock-importer/issues\">Open Issue</a></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    },
+    {
+      "sort": 900000,
+      "name": "Auto Add Features",
+      "type": "text",
+      "_id": "LiVwLebJ7Ih66gBw",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1 data-path-to-node=\"2\">Auto Add Features</h1><p data-path-to-node=\"3\">This module generates code so you can use for a template module. This approach saves significant time.</p><p></p><h2 data-path-to-node=\"4\">Installation</h2><ol data-path-to-node=\"5\"><li><p data-path-to-node=\"5,0,0\"><strong data-path-to-node=\"5,0,0\" data-index-in-node=\"0\">Download the Template:</strong> Obtain the module template at <a href=\"https://github.com/brunocalado/dh-statblock-importer/raw/refs/heads/main/assets/zips/my-daggerheart-features.zip\">https://github.com/brunocalado/dh-statblock-importer/raw/refs/heads/main/assets/zips/my-daggerheart-features.zip</a>.</p></li><li><p data-path-to-node=\"5,1,0\"><strong data-path-to-node=\"5,1,0\" data-index-in-node=\"0\">Directory Placement:</strong> Extract the folder into your Foundry VTT data path: <code data-path-to-node=\"5,1,0\" data-index-in-node=\"73\">Data/modules/my-daggerheart-features</code></p></li></ol><p></p><h2 data-path-to-node=\"6\">Configuration</h2><ol data-path-to-node=\"7\"><li><p data-path-to-node=\"7,0,0\">Generate the feature code required for your items.</p></li><li><p data-path-to-node=\"7,1,0\">Open <code data-path-to-node=\"7,1,0\" data-index-in-node=\"5\">features.js</code> inside the module folder.</p></li><li><p data-path-to-node=\"7,2,0\"><strong data-path-to-node=\"7,2,0\" data-index-in-node=\"0\">Manual Edit:</strong> Paste the generated code into the designated section.</p></li><li><p>Enable the module <strong>\"My Daggerheart Features\"</strong> in your world.</p></li><li><p data-path-to-node=\"7,3,0\"><strong data-path-to-node=\"7,3,0\" data-index-in-node=\"0\">Save &amp; Refresh:</strong> Restart your Foundry VTT world to apply the changes.</p></li></ol>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.361",
+        "systemId": "daggerheart",
+        "systemVersion": "2.2.5",
+        "createdTime": 1779290879082,
+        "modifiedTime": 1779290879082,
+        "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+      },
+      "ownership": {
+        "default": -1
+      }
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.dh-statblock-importer.journal.JournalEntry.skE6HClujYrdKfKp",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "colossus-of-the-drylands",
+      "uuid": "JournalEntry.skE6HClujYrdKfKp",
+      "coreVersion": "14.363",
+      "systemId": "daggerheart",
+      "systemVersion": "2.3.1"
+    },
+    "coreVersion": "14.361",
+    "systemId": "daggerheart",
+    "systemVersion": "2.2.5",
+    "createdTime": 1779290879082,
+    "modifiedTime": 1779290879082,
+    "lastModifiedBy": "IY92FBQ8LnMTKgqf"
+  },
+  "ownership": {
+    "default": 0
+  }
+}
