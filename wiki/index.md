@@ -23,7 +23,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-06-05 | Total pages: 47 | Sources ingested: 25
+Last updated: 2026-06-07 | Total pages: 63 | Sources ingested: 27
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -96,11 +96,27 @@ Hub: [[domains/daggerheart/_index|Daggerheart Domain Index]]
 
 **Conceptos:**
 - [[Daggerheart]] — sistema base: dados de dualidad, Hope/Fear, mecánicas core
+- [[Clases Daggerheart]] — las 9 clases: dominios, EVA, HP, Hope Features, rasgos clave
+- [[Ancestrias y Comunidades Daggerheart]] — 18 ancestrías + 9 comunidades con todos sus rasgos
+- [[Mecanicas Core Daggerheart]] — referencia completa de reglas: tiradas, HP/Estrés, armadura, condiciones, muerte, descansos
+- [[Guia GM Daggerheart]] — principios GM, movimientos, gastar Fear, estructura de sesión y campaña
+- [[Campaign Frames Daggerheart]] — Witherwild, Five Banners Burning, Beast Feast, Age of Umbra + más
 - [[Sistema de Puntos de Batalla]] — fórmula (3×PJ)+2, costes por tipo de adversario
 - [[Tipos de Adversarios Daggerheart]] — 10 tipos: Minion → Solo, con Battle Point costs
-- [[Dominios Daggerheart]] — tier list S→C de los 9 dominios de cartas
+- [[Dominios Daggerheart]] — tier list S→C de los 9 dominios + links a cartas completas
+- [[domains/daggerheart/dominio-arcana|Arcana]] — referencia completa L1–10: teleportación, caos, Falling Sky, Adjust Reality
+- [[domains/daggerheart/dominio-blade|Blade]] — referencia completa L1–10: daño bruto, Frenzy, Onslaught, Battle Monster
+- [[domains/daggerheart/dominio-bones|Bones]] — referencia completa L1–10: evasión táctica, Deathrun, Bone-Touched
+- [[domains/daggerheart/dominio-codex|Codex]] — referencia completa L1–10: grimorios + Disintegration Wave, Teleport, Safe Haven
+- [[domains/daggerheart/dominio-grace|Grace]] — referencia completa L1–10: persuasión, Copycat, Notorious, Encore
+- [[domains/daggerheart/dominio-midnight|Midnight]] — referencia completa L1–10: sigilo, Eclipse, Night Terror, Specter
+- [[domains/daggerheart/dominio-sage|Sage]] — referencia completa L1–10: naturaleza, Tempest, Force of Nature, Wild Surge
+- [[domains/daggerheart/dominio-splendor|Splendor]] — referencia completa L1–10: curación, Resurrection, Smite, Stunning Sunlight
+- [[domains/daggerheart/dominio-valor|Valor]] — referencia completa L1–10: tank, Unbreakable, Hold the Line, Rise Up
 
 **Fuentes:**
+- [[daggerheart-core-parte1]] — CoreDagger.md Caps. 1–2: creación de personaje + mecánicas base
+- [[daggerheart-core-parte2]] — CoreDagger.md Caps. 3–5: herramientas GM + campaign frames + apéndice
 - [[daggerheart-adversarios-oficiales]] — bestiario T1–T4 (4 archivos, cientos de adversarios)
 - [[daggerheart-adversarios-inventados]] — Velk el Forsaken, Avelin Khoras (homebrew)
 - [[daggerheart-campañas]] — El Fin de Branneth (grimdark L1), Riftmas (Christmas), Sablewood (quickstart)

@@ -24,6 +24,8 @@ Navigation: [[index]] | [[log]] | [[hot]]
 
 | Fuente | Descripción |
 |--------|-------------|
+| [[daggerheart-core-parte1]] | Core rulebook Caps. 1–2: Creación de personaje + mecánicas base (jugadores) |
+| [[daggerheart-core-parte2]] | Core rulebook Caps. 3–5: Herramientas GM + Campaign Frames + Apéndice |
 | [[daggerheart-adversarios-oficiales]] | Adversarios oficiales Tier 1–4 (bestiario completo) |
 | [[daggerheart-adversarios-inventados]] | Custom: Velk el Olvidado, Avelin Khoras |
 | [[daggerheart-campañas]] | El Fin de Branneth · Riftmas · Los Mensajeros de Sablewood |
@@ -40,9 +42,23 @@ Navigation: [[index]] | [[log]] | [[hot]]
 | Concepto | Qué cubre |
 |----------|-----------|
 | [[Daggerheart]] | Sistema base: dados de dualidad, Hope/Fear, mecánicas core |
+| [[Clases Daggerheart]] | Las 9 clases: dominios, EVA, HP, Hope Feature, rasgos de clase |
+| [[Ancestrias y Comunidades Daggerheart]] | 18 ancestrías + 9 comunidades con todos sus rasgos |
+| [[Mecanicas Core Daggerheart]] | Referencia completa: tiradas, HP/Estrés, armadura, condiciones, muerte, descansos |
+| [[Guia GM Daggerheart]] | Principios GM, movimientos, gastar Fear, estructura de sesión |
+| [[Campaign Frames Daggerheart]] | 4+ tramas de campaña oficiales con pitch, temas, mecánicas especiales |
 | [[Sistema de Puntos de Batalla]] | Fórmula (3×PJ)+2, ajustes, coste por tipo de adversario |
 | [[Tipos de Adversarios Daggerheart]] | 10 tipos: Minion → Solo, con coste en Battle Points |
-| [[Dominios Daggerheart]] | Tier list S→C de los 9 dominios de cartas |
+| [[Dominios Daggerheart]] | Tier list S→C de los 9 dominios + links a páginas individuales |
+| [[domains/daggerheart/dominio-arcana\|Arcana]] | Todas las cartas Arcana L1–10: teleportación, caos, control |
+| [[domains/daggerheart/dominio-blade\|Blade]] | Todas las cartas Blade L1–10: daño bruto, Frenzy, Onslaught |
+| [[domains/daggerheart/dominio-bones\|Bones]] | Todas las cartas Bones L1–10: evasión, Deathrun, On the Brink |
+| [[domains/daggerheart/dominio-codex\|Codex]] | Todas las cartas Codex L1–10: grimorios + hechizos avanzados |
+| [[domains/daggerheart/dominio-grace\|Grace]] | Todas las cartas Grace L1–10: persuasión, Copycat, Notorious |
+| [[domains/daggerheart/dominio-midnight\|Midnight]] | Todas las cartas Midnight L1–10: sigilo, Eclipse, Night Terror |
+| [[domains/daggerheart/dominio-sage\|Sage]] | Todas las cartas Sage L1–10: naturaleza, Tempest, Force of Nature |
+| [[domains/daggerheart/dominio-splendor\|Splendor]] | Todas las cartas Splendor L1–10: curación, Resurrection, Smite |
+| [[domains/daggerheart/dominio-valor\|Valor]] | Todas las cartas Valor L1–10: tank, Unbreakable, Hold the Line |
 
 ---
 

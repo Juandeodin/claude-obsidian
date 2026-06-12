@@ -12,7 +12,6 @@ related:
   - "[[daggerheart-mecanicas-nuevas]]"
   - "[[domains/daggerheart/_index|Daggerheart Domain]]"
 ---
-
 # Set de Morva — La Sin-Nombre
 
 > *"No hay oración más sincera que la que se pronuncia cuando duele."*

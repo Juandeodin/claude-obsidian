@@ -2,12 +2,21 @@
 type: concept
 title: "Dominios Daggerheart"
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2026-06-07
 tags: [daggerheart, dominios, cartas, tier-list]
 status: evergreen
 related:
   - "[[Daggerheart]]"
   - "[[daggerheart-equipamiento]]"
+  - "[[domains/daggerheart/dominio-arcana]]"
+  - "[[domains/daggerheart/dominio-blade]]"
+  - "[[domains/daggerheart/dominio-bones]]"
+  - "[[domains/daggerheart/dominio-codex]]"
+  - "[[domains/daggerheart/dominio-grace]]"
+  - "[[domains/daggerheart/dominio-midnight]]"
+  - "[[domains/daggerheart/dominio-sage]]"
+  - "[[domains/daggerheart/dominio-splendor]]"
+  - "[[domains/daggerheart/dominio-valor]]"
 ---
 
 # Dominios de Daggerheart
@@ -42,14 +51,14 @@ Basada en utilidad + daño + sinergia general.
 
 ## Los 9 Dominios (Orden Alfabético)
 
-| Dominio | Arquetipo | Rasgo clave |
-|---------|-----------|-------------|
-| Arcana | Mago universal | Spellcast (cualquier rasgo), control del campo |
-| Blade | Guerrero ofensivo | Daño físico alto, críticos |
-| Bones | Evasivo / contra-ataque | Reacciones, evasión, daño condicional |
-| Codex | Sabio arcano | Conocimiento + daño mágico |
-| Grace | Soporte arriesgado | Gasta Stress propio/ajeno para efectos |
-| Midnight | Pícaro / sombras | Ocultamiento, robo, daño desde Hidden |
-| Sage | Soporte puro | Buff a aliados, debuff a enemigos |
-| Splendor | Curandero | Curación, eliminar condiciones, Hope |
-| Valor | Tanque / protector | Armadura, reducir daño, Stress management |
+| Dominio | Arquetipo | Rasgo clave | Referencia completa |
+|---------|-----------|-------------|---------------------|
+| Arcana | Mago universal | Spellcast (cualquier rasgo), control del campo | [[domains/daggerheart/dominio-arcana\|Cartas Arcana]] |
+| Blade | Guerrero ofensivo | Daño físico alto, críticos | [[domains/daggerheart/dominio-blade\|Cartas Blade]] |
+| Bones | Evasivo / contra-ataque | Reacciones, evasión, daño condicional | [[domains/daggerheart/dominio-bones\|Cartas Bones]] |
+| Codex | Sabio arcano | Grimorios L1–4, hechizos avanzados L5–10 | [[domains/daggerheart/dominio-codex\|Cartas Codex]] |
+| Grace | Soporte arriesgado | Gasta Stress propio/ajeno para efectos | [[domains/daggerheart/dominio-grace\|Cartas Grace]] |
+| Midnight | Pícaro / sombras | Ocultamiento, robo, daño desde Hidden | [[domains/daggerheart/dominio-midnight\|Cartas Midnight]] |
+| Sage | Soporte puro | Buff a aliados, debuff a enemigos | [[domains/daggerheart/dominio-sage\|Cartas Sage]] |
+| Splendor | Curandero | Curación, eliminar condiciones, Hope | [[domains/daggerheart/dominio-splendor\|Cartas Splendor]] |
+| Valor | Tanque / protector | Armadura, reducir daño, Stress management | [[domains/daggerheart/dominio-valor\|Cartas Valor]] |

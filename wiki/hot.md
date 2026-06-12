@@ -18,36 +18,35 @@ Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
 
-2026-06-05: **FVTT Statblock Importer ingestado** — módulo `dh-statblock-importer` de brunocalado. Formatos de importación para 8 tipos de items (adversarios, ambientes, armas, armaduras, features, domain cards, loot, consumibles). Incluye prompt mágico de IA y reglas de detección automática de acciones. Ver [[daggerheart-fvtt-statblock-importer]].
+2026-06-07: **9 páginas de cartas de dominio creadas** — una por dominio (Arcana, Blade, Bones, Codex, Grace, Midnight, Sage, Splendor, Valor). Cada página lista todas las cartas L1–10 con RC, efecto y notas para el GM. Direcciones c-000010 a c-000018.
 
 ## Key Recent Facts
 
-- **FVTT Statblock Importer**: módulo `dh-statblock-importer` documentado. Para importar a Foundry, usar los formatos en [[daggerheart-fvtt-statblock-importer]] o el "Prompt Mágico" para que Claude formatee el texto crudo. La detección automática de acciones incluye: mark stress, spend fear, tiradas de reacción, ataques, y dados como inline rolls `[[/r XdY]]`.
-- **Set de Morva** creado: 6 piezas T3–T4 + 2 consumibles + set bonuses. Loop central: dolor dado/recibido como recurso. Ver [[daggerheart-set-morva]].
+- **Cartas de dominio documentadas**: 9 páginas individuales bajo `wiki/domains/daggerheart/`. Cada una cubre L1–10 con efectos completos + notas para el GM.
+- **CoreDagger ingesta completa**: 9 clases ([[Clases Daggerheart]]), 18 ancestrías + 9 comunidades ([[Ancestrias y Comunidades Daggerheart]]), mecánicas ([[Mecanicas Core Daggerheart]]), guía GM ([[Guia GM Daggerheart]]), campaign frames ([[Campaign Frames Daggerheart]]).
+- **Cartas destacadas a nivel alto**: Falling Sky (Arcana L10), Disintegration Wave (Codex L9, mata adversarios DIF≤18), Resurrection (Splendor L10, DC 20), Unbreakable (Valor L10).
+- **Splendor** es el único dominio con curación real masiva; sin un Seraph, el grupo depende de Healing Field (Sage L4) o Mending Touch (Splendor L1).
+- **Campaign Frames disponibles**: Witherwild (•), Five Banners Burning (••), Beast Feast (••), Age of Umbra (•••), Motherboard (pendiente).
 - El vault tiene un dominio completo de **Daggerheart** (TTRPG de Critical Role). Hub en `wiki/domains/daggerheart/_index.md`.
-- 21 archivos fuente en `.raw/DaggerHeart/`: bestiario T1–T4, 3 campañas, armas/armaduras T1–T4, ambientes oficiales + homebrew, 3 mecánicas caseras.
-- La campaña **El Fin de Branneth** es el recurso más rico: 15 salas de mazmorra, 5 finales posibles, contexto grimdark con la Reina Encadenada.
-- CoreDagger.md (1.2MB) no pudo leerse completo — contiene el reglamento base completo.
 
 ## Recent Changes
 
-- Created: [[daggerheart-fvtt-statblock-importer]] (FVTT Statblock Importer reference)
-- Updated: [[domains/daggerheart/_index]] (nueva entrada), [[index]] (47 pages), [[log]] (nueva entrada)
-- Previo: [[daggerheart-set-morva]] (Set de Morva, T3–T4 homebrew)
-- Previo: [[daggerheart-adversarios-oficiales]], [[daggerheart-adversarios-inventados]], [[daggerheart-campañas]], [[daggerheart-equipamiento]], [[daggerheart-encuentros]], [[daggerheart-mecanicas-nuevas]]
+- Created: [[domains/daggerheart/dominio-arcana]], [[domains/daggerheart/dominio-blade]], [[domains/daggerheart/dominio-bones]], [[domains/daggerheart/dominio-codex]], [[domains/daggerheart/dominio-grace]], [[domains/daggerheart/dominio-midnight]], [[domains/daggerheart/dominio-sage]], [[domains/daggerheart/dominio-splendor]], [[domains/daggerheart/dominio-valor]]
+- Updated: [[Dominios Daggerheart]] (links a páginas individuales), [[domains/daggerheart/_index]] (9 nuevas entradas), [[index]] (63 pages)
+- Previo: [[daggerheart-core-parte1]], [[daggerheart-core-parte2]], [[Clases Daggerheart]], [[Ancestrias y Comunidades Daggerheart]], [[Mecanicas Core Daggerheart]], [[Guia GM Daggerheart]], [[Campaign Frames Daggerheart]]
 
 ## Active Threads
 
 - El usuario juega Daggerheart como GM. El vault es su biblioteca de referencia durante sesiones.
-- `CoreDagger.md` (1.2MB) pendiente de ingestión parcial — demasiado grande para leer completo. Considerar ingesta por secciones.
+- CoreDagger.md **completamente ingestado**: reglas, mecánicas, clases, campaign frames, y ahora todas las cartas de dominio.
+- Pendiente: leer Motherboard y Colossus of the Drylands en detalle (están en CoreDagger pero solo con stub).
 - Adversarios custom (Velk, Avelin Khoras) sugieren campaña propia en desarrollo.
 
 ## Plugin State
 
 - **Version**: 1.9.2
-- **Skills registrados**: 11 (configurados esta sesión en `.claude/commands/`)
-- **Wiki pages**: 45 total (34 previas + 11 nuevas de Daggerheart)
-- **Fuentes ingestadas**: 23 (1 previas de claude-obsidian ecosystem + 21 de DaggerHeart + 1 original)
+- **Wiki pages**: 63 total (54 previas + 9 nuevas de cartas de dominio)
+- **Fuentes ingestadas**: 27 total
 
 ---
 

@@ -25,6 +25,25 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 
 ---
 
+## [2026-06-07] ingest | Daggerheart — Apéndice Cartas de Dominio (9 páginas)
+
+- Source: `.raw/DaggerHeart/CoreDagger.md` (apéndice, líneas 33590–36298)
+- Pages created (9): `wiki/domains/daggerheart/dominio-arcana.md` (c-000010), `dominio-blade.md` (c-000011), `dominio-bones.md` (c-000012), `dominio-codex.md` (c-000013), `dominio-grace.md` (c-000014), `dominio-midnight.md` (c-000015), `dominio-sage.md` (c-000016), `dominio-splendor.md` (c-000017), `dominio-valor.md` (c-000018)
+- Pages updated: `wiki/concepts/Dominios Daggerheart.md`, `wiki/domains/daggerheart/_index.md`, `wiki/index.md` (63), `wiki/hot.md`, `wiki/log.md`
+- Contenido: todas las cartas L1–10 de los 9 dominios con RC, efectos completos y notas para el GM
+
+---
+
+## [2026-06-07] ingest | Daggerheart Core Rulebook (CoreDagger.md) — Parte 1 + Parte 2
+
+- Source: `.raw/DaggerHeart/CoreDagger.md` (38.719 líneas, 1.2MB)
+- Summaries: [[daggerheart-core-parte1]] (jugadores) · [[daggerheart-core-parte2]] (GM + escenarios)
+- Pages created: [[Clases Daggerheart]], [[Ancestrias y Comunidades Daggerheart]], [[Mecanicas Core Daggerheart]], [[Guia GM Daggerheart]], [[Campaign Frames Daggerheart]]
+- Pages updated: [[domains/daggerheart/_index]], [[index]], [[hot]]
+- Key insight: El sistema completo está documentado. 9 clases, 18 ancestrías, 9 comunidades, mecánicas completas, 4+ campaign frames oficiales incluyendo Age of Umbra de Matthew Mercer. División Parte 1 (capítulos 1-2) / Parte 2 (capítulos 3-5) permite consultarlo sin sobrecarga de contexto.
+
+---
+
 ## [2026-06-05] ingest | FVTT Statblock Importer — dh-statblock-importer (brunocalado)
 - Source: `.raw/DaggerHeart/FVTT-statblock-importer-instructions.json`
 - Summary: [[daggerheart-fvtt-statblock-importer]]
